@@ -8,7 +8,6 @@
 | Leonardo Vincenzi | Postdoctoral fellow | joined November 2026 |
 | Roberto Corral López | EMBO Postdoctoral fellow | joined September 2026 |
 | Alessia Tatti | Postdoctoral fellow | joined July 2026 |
-| Camilla Reginatto De Pierri | Postdoctoral fellow | joined December 2025 |
 | Federico Fontana | Postdoctoral fellow | joined November 2025 |
 | Alessio Caramori | PhD candidate 41st cycle | joined November 2025 |
 | Riccardo Vanini | PhD candidate 40th cycle | joined November 2024, co-supervised with [Prof. Enrico Domenici](https://www.cibio.unitn.it/302/laboratory-of-neurogenomic-biomarkers) |
@@ -28,5 +27,6 @@
 
 | Name | Position | Notes |
 |------|----------|-------|
-| Elisa Piperni | PhD candidate SEMM 37th cycle | co-supervised with [Prof. Nicola Segata](http://segatalab.cibio.unitn.it/) |
-| Michal Punčochář | PhD candidate 37th cycle | co-supervised with [Prof. Nicola Segata](http://segatalab.cibio.unitn.it/) |
+| Camilla Reginatto De Pierri | Postdoctoral fellow | December 2025 - December 2026 |
+| Elisa Piperni | PhD SEMM 37th cycle (2025) | co-supervised with [Prof. Nicola Segata](http://segatalab.cibio.unitn.it/) |
+| Michal Punčochář | PhD 37th cycle (2026) | co-supervised with [Prof. Nicola Segata](http://segatalab.cibio.unitn.it/) |
